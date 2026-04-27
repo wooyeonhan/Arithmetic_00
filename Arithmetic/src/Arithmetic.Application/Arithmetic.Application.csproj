@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Arithmetic.Application</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Arithmetic.Domain\Arithmetic.Domain.csproj" />
+    <ProjectReference Include="..\Arithmetic.Parsing\Arithmetic.Parsing.csproj" />
+  </ItemGroup>
+</Project>
